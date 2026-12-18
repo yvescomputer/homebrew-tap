@@ -1,0 +1,59 @@
+Senji
+Copyright (C) 2026 Yves Computer Company LLC
+
+Senji is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General Public
+License, version 3 only (SPDX: AGPL-3.0-only), as published by the Free Software Foundation, with the additional
+permission below. The full license text is in the LICENSE file.
+
+Senji is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty
+of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Affero General Public License for more details.
+
+
+Additional permission under GNU AGPL version 3 section 7
+--------------------------------------------------------
+
+An "AI Provider Runtime" is a software development kit, command-line program, or other program that an AI model
+provider publishes so that other software can use that provider's models or agents, such as the Claude Agent SDK
+(@anthropic-ai/claude-agent-sdk), Codex, or the Antigravity CLI, including any modified version of it.
+
+If you modify this Program, or any covered work, by linking or combining it with an AI Provider Runtime, containing
+parts covered by the terms of that runtime's own license, Yves Computer Company LLC grants you additional permission
+to convey the resulting work. Corresponding Source for a non-source form of such a combination shall not include the
+source code for the parts of the AI Provider Runtime used, but shall include the source code for the parts of this
+Program and any covered work.
+
+You may remove this additional permission from your copy of the Program or from your modified version of it.
+
+
+What this license covers
+------------------------
+
+This license covers all Senji source code in this repository: the desktop, web and iOS apps, the shared packages,
+and the server code of Senji Cloud. It does not cover:
+
+- The programs, models, and services Senji starts or connects to, such as AI runtimes and models, password managers,
+  phone carriers, connectors, and websites. Their own terms govern your use of them, including whether a consumer
+  plan or sign-in may be used with Senji.
+- Use of the hosted Senji service at senji.bot, including Senji Cloud, accounts, and subscriptions, which is governed
+  by its own terms of service. You may run the Senji Cloud code yourself under this license, but not under the Senji
+  name (see Trademarks).
+- Third-party components included here, such as fonts, which keep their own licenses (see the license files next to
+  them).
+
+Yves Computer Company LLC may also make Senji available under other terms, including through app stores and under
+commercial licenses. For a commercial license that does not carry the AGPL's obligations, write to hello@senji.bot.
+
+
+Trademarks
+----------
+
+"Senji", "Pocket", the Pocket ghost, and the Senji logos are trademarks of Yves Computer Company LLC. The AGPL grants
+no rights to them. You may say that your work is based on Senji, but a modified version you distribute or offer as a
+service must use its own name and artwork, and must not suggest that it is made or endorsed by Yves Computer Company
+LLC.
+
+
+Contributions
+-------------
+
+Contributions are accepted under the Senji Contributor License Agreement in CLA.md.
